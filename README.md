@@ -2,7 +2,7 @@
 
 Managed configuration schema, Intune app configuration examples and setup notes for **[RebootMonitor](https://rebootmonitor.com/)**, a free Android app that records every reboot and the current uptime on the device, and reminds users when a restart is overdue.
 
-[![Get it on Google Play](https://img.shields.io/badge/Google%20Play-RebootMonitor-168039?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=app.rebootmonitor.mobile)
+[![Get it on Google Play](https://img.shields.io/badge/Google%20Play-RebootMonitor-168039?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=app.rebootmonitor.mobile&listing=it-admin)
 
 Shared Android devices, kiosks and frontline phones are rarely restarted. Android itself keeps no reboot history, so there is no easy way to see how long a device has been running or whether the restart you asked for actually happened. RebootMonitor shows it on the device, and an app configuration policy sets the reminder for every device from one place.
 
