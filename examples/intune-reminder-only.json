@@ -1,0 +1,8 @@
+{
+  "kind": "androidenterprise#managedConfiguration",
+  "productId": "app:app.rebootmonitor.mobile",
+  "managedProperty": [
+    { "key": "reminder_enabled", "valueBool": true },
+    { "key": "reminder_days", "valueString": "7" }
+  ]
+}

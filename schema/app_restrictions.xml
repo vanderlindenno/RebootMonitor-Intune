@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- RebootMonitor managed configuration (app restrictions), as declared in the app.
+     Titles and descriptions are the English strings the app ships; Intune shows these. -->
+<restrictions xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Reboot reminder: On (default) or off. When this key or the number of days is set, the reminder is
+         managed: users cannot change it in Settings. When off, there is no notification, badge or pop-up,
+         and the status still follows 7 days. -->
+    <restriction
+        android:key="reminder_enabled"
+        android:restrictionType="bool"
+        android:defaultValue="true"
+        android:title="Reboot reminder" />
+
+    <!-- Days until a reboot is recommended: 3, 7 (default) or 14. After this many days without a reboot the
+         status changes to "Reboot recommended" and, when the reminder is on, the notification and pop-up
+         appear. Setting this also locks the reminder for users. -->
+    <restriction
+        android:key="reminder_days"
+        android:restrictionType="choice"
+        android:defaultValue="7"
+        android:entries="3 days | 7 days (Recommended) | 14 days"
+        android:entryValues="3 | 7 | 14"
+        android:title="Days until a reboot is recommended" />
+
+    <!-- License key: the license key of your organisation. Hide settings and Hide website button only work
+         with a valid license key, and a valid key also shows your organisation's name in the information
+         screen instead of the donation link. The reminder keys work without a license. -->
+    <restriction
+        android:key="license_key"
+        android:restrictionType="string"
+        android:title="License key" />
+
+    <!-- Hide settings: off by default. Hides the settings (gear) button in the app and on the widget, so users
+         cannot open Settings. The battery optimization and widget shortcuts in Settings are then out of reach
+         too. Needs a valid license key. -->
+    <restriction
+        android:key="hide_settings"
+        android:restrictionType="bool"
+        android:defaultValue="false"
+        android:title="Hide settings" />
+
+    <!-- Hide website button: off by default. Hides the "Visit website" button in the information (i) screen.
+         Needs a valid license key. -->
+    <restriction
+        android:key="hide_website"
+        android:restrictionType="bool"
+        android:defaultValue="false"
+        android:title="Hide website button" />
+</restrictions>

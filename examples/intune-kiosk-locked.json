@@ -1,0 +1,11 @@
+{
+  "kind": "androidenterprise#managedConfiguration",
+  "productId": "app:app.rebootmonitor.mobile",
+  "managedProperty": [
+    { "key": "reminder_enabled", "valueBool": true },
+    { "key": "reminder_days", "valueString": "3" },
+    { "key": "license_key", "valueString": "RM1.paste-your-license-key-here" },
+    { "key": "hide_settings", "valueBool": true },
+    { "key": "hide_website", "valueBool": true }
+  ]
+}
